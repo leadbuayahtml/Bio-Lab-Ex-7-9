@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bio 10 Deep Quiz: Exercises 7, 8, 9</title>
+<style>
+:root{--bg:#f3f6f1;--card:#fff;--ink:#16241a;--mut:#5b6b5f;--line:#cfdacd;--acc:#2f6b3a;--accf:#fff;--ok:#1f7a3a;--okb:#dff3e3;--no:#a32a2a;--nob:#f9e1e1}
+@media(prefers-color-scheme:dark){:root{--bg:#101a13;--card:#18271c;--ink:#e6f0e8;--mut:#9db0a1;--line:#2c4231;--acc:#6fcf84;--accf:#0e1a11;--ok:#7be093;--okb:#1c3a25;--no:#ff8f8f;--nob:#412323}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Georgia,'Times New Roman',serif}
+main{max-width:720px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:1.7rem;margin:.2em 0}p.s{color:var(--mut);margin:0 0 18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px;margin-bottom:14px}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+button{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:9px 14px}
+button:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+button.on,button.go{background:var(--acc);color:var(--accf);border-color:var(--acc)}
+button.go{font-weight:700;padding:11px 20px}
+.opt{display:block;width:100%;text-align:left;margin:8px 0}
+.opt.ok{background:var(--okb);border-color:var(--ok);color:var(--ink)}.opt.no{background:var(--nob);border-color:var(--no)}
+.q{font-size:1.25rem;margin:6px 0 12px}.meta{color:var(--mut);font-size:.9rem}
+.bar{height:6px;background:var(--line);border-radius:3px;overflow:hidden}.bar i{display:block;height:100%;background:var(--acc)}
+input[type=text]{width:100%;font:inherit;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.fb{margin-top:10px;padding:10px;border-radius:8px}.fb.ok{background:var(--okb)}.fb.no{background:var(--nob)}
+label{color:var(--mut);font-size:.9rem}ul{padding-left:20px}
+.chunk{border-top:1px solid var(--line);padding:10px 0}.fc{min-height:180px;text-align:center;cursor:pointer;display:flex;flex-direction:column;justify-content:center}.fc .q{margin:10px 0}[hidden]{display:none!important}</style></head><body><main>
+<h1>Bio 10 Deep Quiz</h1>
+<p class="s">Exercise 7 Photosynthesis, 8 Phylogeny and Systematics, 9 Plant Form and Function.</p>
+<div id="app"></div></main>
+<script>
+const RAW={
+e7:{n:'Ex 7 Photosynthesis',t:`#Concepts
+Process converting light energy into chemical energy in sugars=>Photosynthesis
+The light-dependent stage is also called the=>Light reaction
+The light-independent stage is called the=>Calvin cycle
+Site of the light reaction in the chloroplast=>Thylakoid
+Site of the Calvin cycle in the chloroplast=>Stroma
+Products of the light reaction=>ATP and NADPH
+The "sugar factory"=>Calvin cycle
+Carbon integrated into organic compounds=>Carbon fixation
+Fixed carbon is reduced by the addition of=>Electrons
+Gas released as a by-product of photosynthesis=>Oxygen|O2
+Reactants of photosynthesis=>CO2, H2O and light energy
+Sugar formed in the simplified equation=>C6H12O6|Glucose
+#Lab set-up
+Indicator used to detect dissolved CO2=>Bromothymol blue|BTB
+Volume of distilled water in the beaker=>150 mL
+Time Elodea tubes are kept in light=>24 hours
+Tube A in the Elodea experiment=>Control (BTB only)
+Tube B in the Elodea experiment=>BTB with CO2, no Elodea
+Tube C in the Elodea experiment=>Elodea + BTB with CO2
+Time the leaf is covered with black paper=>2 hours
+Time the leaf is boiled in distilled water=>10 minutes
+Volume of distilled water for boiling the leaf=>50 mL
+Concentration of ethyl alcohol used=>70%
+Plant used in the starch experiment=>Mongo seedlings
+#Reagents and results
+BTB color change when CO2 is blown in=>Blue to yellow
+I2KI is used to test for=>Starch
+Starch plus I2KI gives=>Blue-black color
+Leaf appearance after ethanol boiling=>Bleached`},
+e8:{n:'Ex 8 Systematics basics',t:`#Terms
+Evolutionary history of a species or group of species=>Phylogeny
+Diagram of branching evolutionary relationships=>Phylogenetic tree
+Classifying organisms and determining their relationships=>Systematics
+Theory and practice of classifying organisms=>Taxonomy
+Placing individuals into previously established classes=>Identification
+Ordering organisms into a hierarchy of categories=>Classification
+Orderly array of inclusive levels=>Hierarchy
+Rank or level in a hierarchic classification=>Category
+Distinctive group worthy of a category (e.g. birds)=>Taxon
+Phenotypically uniform species-level sample, specific to insects=>Phenon
+Applying a distinctive name based on a classification scheme=>Nomenclature
+Based on convenient, conspicuous traits with no phylogeny=>Artificial classification
+Based on the totality of traits and genetic relationships=>Natural classification
+Swedish botanist who devised the hierarchy=>Carolus Linnaeus
+Taxonomic level above kingdom=>Domain
+In plants, this follows Kingdom instead of Phylum=>Division
+#Classification in brief
+Number of domains in the three-domain system=>Three
+Domain with Amoeba, bread mold, rice and man=>Eukarya
+Kingdom of bread mold=>Fungi
+Kingdom of rice=>Plantae
+Kingdom of man=>Animalia
+A species name is made of the=>Genus plus specific epithet
+Why domains were added to the system=>Molecular data conflicted with kingdoms
+#Dichotomous keys
+Key where contrasting characters are arranged in pairs=>Dichotomous key
+Most taxonomic keys are=>Artificial
+Parallel leaf, herbaceous (sample key)=>Spider lily
+Parallel leaf, tree-like (sample key)=>Coconut
+Netted leaf, thorns on stem (sample key)=>Rose
+Netted, no thorns, yellow flower (sample key)=>Sunflower
+Netted, no thorns, red flower (sample key)=>Gumamela
+#Lab tasks
+Characteristics to list for each specimen=>Five
+Of those, how many must be unique to the specimen=>Two
+Symmetry choices on the animal sheet=>Asymmetrical, bilateral, radial
+Plant specimen drawing requested=>Habit
+Final lab output for plants and animals=>Dichotomous key`},
+e8p:{n:'Ex 8 Kingdom Plantae',t:`#Plant groups
+Plant group before Pteridophytes in the lab list=>Bryophytes
+Plant group after Bryophytes in the lab list=>Pteridophytes
+Plant group after Pteridophytes in the lab list=>Gymnosperms
+Plant group after Gymnosperms in the lab list=>Angiosperms
+Two types of angiosperms in the lab=>Monocot and dicot
+Division of flowering plants named in the objectives=>Magnoliophyta
+Division of rice in Table 1=>Anthophyta
+#Monocot or dicot
+Grass, monocot or dicot=>Monocot
+Mayana (Plectranthus), monocot or dicot=>Dicot
+Zea mays, monocot or dicot=>Monocot
+Ranunculus, monocot or dicot=>Dicot
+Helianthus, monocot or dicot=>Dicot
+Ixora, monocot or dicot=>Dicot`},
+e8a:{n:'Ex 8 The Nine Animal Phyla',t:`#Animal phyla
+Phylum of sponge (Scypha)=>Porifera
+Phylum of jellyfish (Aurelia)=>Cnidaria
+Phylum of flatworm (Schistosoma)=>Platyhelminthes
+Phylum of roundworm (Ascaris)=>Nematoda
+Phylum of earthworm (Lumbricus)=>Annelida
+Phylum of snail (Helix)=>Mollusca
+Phylum of cockroach (Periplaneta)=>Arthropoda
+Phylum of starfish=>Echinodermata
+Phylum of frog (Bufo)=>Chordata
+#Genus of specimens
+Genus of the sponge=>Scypha
+Genus of the jellyfish=>Aurelia
+Genus of the flatworm=>Schistosoma
+Genus of the roundworm=>Ascaris
+Genus of the earthworm=>Lumbricus
+Genus of the snail=>Helix
+Genus of the cockroach=>Periplaneta
+Genus of the frog=>Bufo
+#Common name of specimens
+Common name of the Porifera specimen=>Sponge
+Common name of the Cnidaria specimen=>Jellyfish
+Common name of the Platyhelminthes specimen=>Flatworm
+Common name of the Nematoda specimen=>Roundworm
+Common name of the Annelida specimen=>Earthworm
+Common name of the Mollusca specimen=>Snail
+Common name of the Arthropoda specimen=>Cockroach
+Common name of the Echinodermata specimen=>Starfish
+Common name of the Chordata specimen=>Frog`},
+e9:{n:'Ex 9 Plant Form and Function',t:`#Regions and organs
+Lower surface of a plant part=>Abaxial
+Upper surface of a plant part=>Adaxial
+Abaxial is also called the=>Ventral side
+Adaxial is also called the=>Dorsal side
+At or near the tip=>Apical
+At or near the bottom=>Basal
+Pertaining to the border or edge=>Marginal
+The three vegetative organs=>Roots, stems, leaves
+The reproductive organs=>Flowers, fruits, seeds
+#Root external and tip
+Dead cells at the tip that protect the root=>Root cap
+Meristematic tissue near the root cap=>Region of cell differentiation
+Newly produced cells begin to grow larger=>Region of elongation
+Cells differentiated into cell types; root hairs present=>Region of maturation
+Specimen used for root tip l.s.=>Zea mays
+#Root anatomy
+Outermost layer of the root=>Epidermis
+Layer next to epidermis, several cells thick=>Cortex
+Single cell layer next to the cortex=>Endodermis
+One to two layers where branch roots arise=>Pericycle
+Primary vascular tissues bounded by pericycle=>Stele|Protostele
+Conducts minerals from roots to stem=>Xylem
+Conducts photosynthates from leaves=>Phloem
+Central ground tissue for storage (monocot root)=>Pith
+Specimen for dicot root c.s.=>Ranunculus
+Specimen for monocot root c.s.=>Zea mays
+#Stem
+Meristematic region at the tip of the stem=>Terminal bud
+Point of leaf attachment along the stem=>Node
+Part of the stem from one node to another=>Internode
+Meristematic region at the nodes=>Axillary bud
+Structures seen along the Gliricidia sepium stem=>Lenticels
+Genus of mayana=>Plectranthus
+Scientific name of kakawate=>Gliricidia sepium
+Outer protective layer of the stem=>Epidermis
+Layer next to the stem epidermis=>Cortex
+Vascular bundles in a ring=>Dicot stem
+Vascular bundles scattered throughout=>Monocot stem
+Central storage tissue of the dicot stem=>Pith
+Specimen for dicot stem c.s.=>Helianthus
+Specimen for monocot stem c.s.=>Zea mays
+#Leaf
+Central main vein of the leaf=>Midrib
+Stalk attaching the blade to the stem=>Petiole
+Flat expanded part of the leaf=>Blade
+Specimen for dicot leaf c.s.=>Ixora
+Specimen for monocot leaf c.s.=>Zea mays
+Top outer layer of the leaf=>Upper epidermis
+Bottom outer layer of the leaf=>Lower epidermis
+Transport tissue labeled in leaf cross sections=>Vascular bundle
+Mesophyll layer paired with palisade in the Ixora leaf=>Spongy mesophyll
+Mesophyll layer paired with spongy in the Ixora leaf=>Palisade mesophyll`}};
+const D={};
+for(const k in RAW){D[k]={n:RAW[k].n,items:[]};
+RAW[k].t.split('#').filter(Boolean).forEach(b=>{const l=b.trim().split('\n');
+l.slice(1).forEach(x=>{const [q,a]=x.split('=>');D[k].items.push({q,al:a.split('|'),a:a.split('|')[0],g:l[0],ex:k})})})}
+const $=s=>document.querySelector(s),app=$('#app');
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const norm=s=>s.toLowerCase().replace(/[^a-z0-9]/g,'');
+const S={mode:'mc',list:[],i:0,score:0,miss:[],key:'',known:0,total:0};
+const C=[];
+Object.keys(D).forEach(k=>{const it=D[k].items,ch=[];
+for(let i=0;i<it.length;i+=10)ch.push(it.slice(i,i+10));
+if(ch.length>1&&ch[ch.length-1].length<5){const l=ch.pop();ch[ch.length-1]=ch[ch.length-1].concat(l)}
+ch.forEach((x,n)=>C.push({id:k+'-'+(n+1),ex:k,n:n+1,items:x,tp:[...new Set(x.map(y=>y.g))].join(', ')}))});
+let P={};try{P=JSON.parse(localStorage.getItem('bio10quiz3')||'{}')}catch(e){}
+function save(){try{localStorage.setItem('bio10quiz3',JSON.stringify(P))}catch(e){}}
+function getItems(id){if(id=='FALL')return Object.keys(D).flatMap(k=>D[k].items);
+if(id[0]=='F')return D[id.slice(1)].items;return C.find(c=>c.id==id).items}
+function home(){
+let h='<p class="meta">Learn one part at a time: flashcards first, then multiple choice, then typing. Take a final when the parts feel solid. Best scores are saved in this browser.</p>';
+Object.keys(D).forEach(k=>{
+h+=`<div class="card"><b>${D[k].n}</b>`;
+C.filter(c=>c.ex==k).forEach(c=>{const p=P[c.id];
+h+=`<div class="chunk"><div><b>Part ${c.n}</b> <span class="meta">${c.items.length} items${p!=null?', best '+p+'%':''}</span><div class="meta">${c.tp}</div></div><div class="row"><button data-c="${c.id}" data-m="fc">Flashcards</button><button data-c="${c.id}" data-m="mc">Multiple choice</button><button data-c="${c.id}" data-m="id">Type it</button></div></div>`});
+const f='F'+k;h+=`<div class="chunk"><b>Final: ${D[k].n}</b> <span class="meta">${D[k].items.length} items${P[f]!=null?', best '+P[f]+'%':''}</span><div class="row"><button class="go" data-c="${f}" data-m="mc">Final (multiple choice)</button><button data-c="${f}" data-m="id">Final (type it)</button></div></div></div>`});
+h+=`<div class="card"><b>Grand final: all three exercises</b> <span class="meta">${Object.keys(D).reduce((n,k)=>n+D[k].items.length,0)} items${P.FALL!=null?', best '+P.FALL+'%':''}</span><div class="row"><button class="go" data-c="FALL" data-m="mc">Grand final (multiple choice)</button><button data-c="FALL" data-m="id">Grand final (type it)</button></div></div>`;
+app.innerHTML=h;
+app.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{S.mode=b.dataset.m;S.key=b.dataset.c;
+let l=getItems(S.key);if(S.mode=='id')l=l.filter(x=>x.a.length<=32);if(!l.length)return;
+start(S.mode=='fc'?l:shuf(l))})}
+function start(l){S.list=l.slice();S.i=0;S.score=0;S.miss=[];
+if(S.mode=='fc'){S.known=0;S.total=l.length;fcShow()}else show()}
+function fcShow(){
+if(!S.list.length){app.innerHTML=`<div class="card"><h2>All ${S.total} cards known</h2><p>Now test yourself on this part.</p><div class="row"><button class="go" id="t1">Multiple choice</button><button id="t2">Type it</button><button id="t3">Back to parts</button></div></div>`;
+const go=m=>{S.mode=m;let l=getItems(S.key);if(m=='id')l=l.filter(x=>x.a.length<=32);start(shuf(l))};
+$('#t1').onclick=()=>go('mc');$('#t2').onclick=()=>go('id');$('#t3').onclick=home;return}
+const it=S.list[0];let f=false;
+app.innerHTML=`<div class="bar"><i style="width:${S.known/S.total*100}%"></i></div><p class="meta">Known ${S.known} of ${S.total}. ${S.list.length} left in the deck.</p>
+<div class="card fc" id="cd" tabindex="0" role="button" aria-label="Flip card"><div class="meta">${it.g}</div><div id="fa"><div class="q">${it.q}?</div></div><p class="meta" id="ht">Tap or press Space to reveal</p></div>
+<div class="row" id="ac" hidden><button id="ag">Again</button><button class="go" id="gt">Got it</button></div><div class="row"><button id="bk">Back to parts</button></div>`;
+const cd=$('#cd');cd.focus();
+const flip=()=>{f=!f;$('#fa').innerHTML=f?`<div class="meta">${it.q}?</div><div class="q"><b>${it.a}</b></div>${it.al.length>1?'<div class="meta">Also: '+it.al.slice(1).join(', ')+'</div>':''}`:`<div class="q">${it.q}?</div>`;
+$('#ht').textContent=f?'Did you know it?':'Tap or press Space to reveal';$('#ac').hidden=!f};
+cd.onclick=flip;cd.onkeydown=e=>{if(e.key==' '||e.key=='Enter'){e.preventDefault();flip()}};
+$('#gt').onclick=()=>{S.list.shift();S.known++;fcShow()};
+$('#ag').onclick=()=>{S.list.push(S.list.shift());fcShow()};$('#bk').onclick=home}
+function opts(it){const all=D[it.ex].items;let p=[...new Set(all.filter(x=>x.g==it.g).map(x=>x.a))].filter(a=>a!=it.a);
+if(p.length<3)p=p.concat([...new Set(all.map(x=>x.a))].filter(a=>a!=it.a&&!p.includes(a)));
+return shuf([it.a,...shuf(p).slice(0,3)])}
+function show(){
+if(S.i>=S.list.length)return end();
+const it=S.list[S.i],pct=S.i/S.list.length*100;
+app.innerHTML=`<div class="bar"><i style="width:${pct}%"></i></div><p class="meta">Item ${S.i+1} of ${S.list.length}. Score ${S.score}. ${D[it.ex].n}, ${it.g}</p>
+<div class="card"><div class="q">${it.q}?</div><div id="in"></div><div id="fb"></div></div>`;
+if(S.mode=='mc'){$('#in').innerHTML=opts(it).map(o=>`<button class="opt">${o}</button>`).join('');
+$('#in').querySelectorAll('button').forEach(b=>b.onclick=()=>grade(it,b.textContent,b))}
+else{$('#in').innerHTML=`<label for="t">Your answer</label><input type="text" id="t" autocomplete="off"><div class="row"><button class="go" id="ck">Check</button><button id="sk">Show answer</button></div>`;
+const t=$('#t');t.focus();const go=()=>{const v=norm(t.value);if(!v)return;
+const ok=it.al.some(a=>{const n=norm(a);return n==v||(v.length>=5&&n.includes(v))});grade(it,t.value,null,ok)};
+$('#ck').onclick=go;t.onkeydown=e=>{if(e.key=='Enter')go()};$('#sk').onclick=()=>grade(it,'',null,false)}}
+function grade(it,val,btn,ok){
+if(ok===undefined)ok=it.al.some(a=>norm(a)==norm(val));
+if(ok)S.score++;else S.miss.push(it);
+if(S.mode=='mc'){document.querySelectorAll('.opt').forEach(b=>{b.disabled=true;if(b.textContent==it.a)b.classList.add('ok');else if(b==btn)b.classList.add('no')})}
+else{$('#in').querySelectorAll('input,button').forEach(b=>b.disabled=true)}
+$('#fb').innerHTML=`<div class="fb ${ok?'ok':'no'}">${ok?'Correct.':'Not quite.'} Answer: <b>${it.a}</b>${it.al.length>1?' (also accepted: '+it.al.slice(1).join(', ')+')':''}</div><div class="row"><button class="go" id="nx">${S.i+1<S.list.length?'Next':'See results'}</button></div>`;
+$('#nx').focus();$('#nx').onclick=()=>{S.i++;show()}}
+function end(){
+const n=S.list.length;{const pc=Math.round(S.score/n*100);if(S.key&&(P[S.key]==null||pc>P[S.key])){P[S.key]=pc;save()}}
+app.innerHTML=`<div class="card"><h2>${S.score} / ${n} (${Math.round(S.score/n*100)}%)</h2>
+${S.miss.length?`<b>Review these</b><ul>${S.miss.map(m=>`<li>${m.q}: <b>${m.a}</b></li>`).join('')}</ul>`:'<p>Perfect run.</p>'}
+<div class="row">${S.miss.length?'<button class="go" id="rm">Retry missed</button>':''}<button id="ag">Restart same set</button><button id="hm">Back to parts</button></div></div>`;
+if(S.miss.length)$('#rm').onclick=()=>start(shuf(S.miss));
+$('#ag').onclick=()=>start(shuf(S.list));$('#hm').onclick=home}
+home();
+</script></body></html>
